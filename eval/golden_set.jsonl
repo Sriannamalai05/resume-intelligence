@@ -1,0 +1,19 @@
+{"question":"What programming languages and tools does Mira Sen list?","reference":"Mira Sen lists Python, SQL, Tableau, Excel, and XGBoost among her skills.","expect_answer":true,"expected_filename":"Mira_Sen.docx"}
+{"question":"What was Mira Sen's role and company?","reference":"Mira Sen worked as a Data Analyst at Northstar Labs.","expect_answer":true,"expected_filename":"Mira_Sen.docx"}
+{"question":"What dates did Mira Sen work at Northstar Labs?","reference":"Mira Sen worked at Northstar Labs from January 2023 through December 2024.","expect_answer":true,"expected_filename":"Mira_Sen.docx"}
+{"question":"What project did Mira Sen build and what result did it achieve?","reference":"Mira Sen built Retail Demand Forecasting with XGBoost and Python, reducing the stockout rate by 12%.","expect_answer":true,"expected_filename":"Mira_Sen.docx"}
+{"question":"What degree and college did Mira Sen attend?","reference":"Mira Sen earned a BSc in Statistics at Riverbend University.","expect_answer":true,"expected_filename":"Mira_Sen.docx"}
+{"question":"What is Mira Sen's CGPA?","reference":"Mira Sen's CGPA is 8.6 out of 10.","expect_answer":true,"expected_filename":"Mira_Sen.docx"}
+{"question":"What are Mira Sen's Class 10 and Class 12 marks?","reference":"Mira Sen scored 92% in Class 10 and 88% in Class 12.","expect_answer":true,"expected_filename":"Mira_Sen.docx"}
+{"question":"List Mira Sen's certifications.","reference":"Mira Sen holds the Google Data Analytics Professional Certificate.","expect_answer":true,"expected_filename":"Mira_Sen.docx"}
+{"question":"Which candidate has Rust experience?","reference":"Nila Das has Rust experience.","expect_answer":true,"expected_filename":"Nila_Das.docx"}
+{"question":"What company did Arjun Rao work for?","reference":"Arjun Rao works as a Software Engineer at CedarWorks Systems.","expect_answer":true,"expected_filename":"Arjun_Rao.docx"}
+{"question":"What is Arjun Rao's previous job title?","reference":"Arjun Rao's job title is Software Engineer.","expect_answer":true,"expected_filename":"Arjun_Rao.docx"}
+{"question":"Which project did Arjun Rao work on?","reference":"Arjun Rao worked on an Inventory API for inventory tracking and order updates.","expect_answer":true,"expected_filename":"Arjun_Rao.docx"}
+{"question":"What degree and institute did Arjun Rao attend?","reference":"Arjun Rao earned a BTech in Computer Science at Lakeview Institute of Technology.","expect_answer":true,"expected_filename":"Arjun_Rao.docx"}
+{"question":"What certificate does Arjun Rao have?","reference":"Arjun Rao holds the AWS Certified Cloud Practitioner certification.","expect_answer":true,"expected_filename":"Arjun_Rao.docx"}
+{"question":"What is Nila Das's college CGPA?","reference":"Nila Das's CGPA is 7.9 out of 10.","expect_answer":true,"expected_filename":"Nila_Das.docx"}
+{"question":"Did Mira Sen earn a medical license?","reference":"The resume does not state that Mira Sen earned a medical license.","expect_answer":false,"expected_filename":"Mira_Sen.docx"}
+{"question":"What is Arjun Rao's GRE score?","reference":"The resume does not state Arjun Rao's GRE score.","expect_answer":false,"expected_filename":"Arjun_Rao.docx"}
+{"question":"Does Nila Das have a PMP certification?","reference":"The resume does not state that Nila Das has a PMP certification.","expect_answer":false,"expected_filename":"Nila_Das.docx"}
+{"question":"What is Mira Sen's expected salary?","reference":"The resume does not provide Mira Sen's expected salary.","expect_answer":false,"expected_filename":"Mira_Sen.docx"}
